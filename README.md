@@ -179,23 +179,6 @@ Currently, I'm strengthening my foundation in genomics while expanding into AI-d
 
 ---
 
-# GitHub Statistics
-
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=7ahseeen&theme=github-dark-blue&hide_border=true"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=7ahseeen&theme=github-dark&hide_border=true"/>
-
-</div>
-
----
-
 # Let's Connect
 
 <p align="center">
