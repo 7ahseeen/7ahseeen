@@ -57,7 +57,7 @@
 
 <div align="center">
 
-# Hi, I'm Tahsin Ahmed 👋
+# Hi, I'm Tahsin Ahmed
 
 ### Bioinformatics Engineering Student • Scientific Software Developer • Computational Biology Enthusiast
 
@@ -166,58 +166,16 @@ Currently, I'm strengthening my foundation in genomics while expanding into AI-d
 
 ---
 
-> **"I enjoy building software that bridges biology and computation—transforming biological questions into reproducible, practical, and open scientific tools."**
-
 # Featured Projects
 
-> *Building software that solves real biological and computational problems.*
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Identrix](https://github.com/7ahseeen/Identrix) | Desktop app for local DNA, RNA and protein sequence alignment. Sequences never leave your machine. | Python, Biopython, CustomTkinter |
+| [GeneLens](https://github.com/7ahseeen/GeneLens) | Desktop app that looks up genes and proteins in NCBI and UniProt and shows the results side by side. | Java, Swing, Gson |
+| [MutaMac](https://github.com/7ahseeen/MutaMac) | A DNA mismatch counter built from logic gates in the Digital simulator. | Digital (logic simulator) |
+| [allosteric-egfr-inhibitor-discovery](https://github.com/7ahseeen/allosteric-egfr-inhibitor-discovery) | Early-stage computer-aided drug design workflow on mutant EGFR (PDB 8TO4), completed in The Insilico Lab training. | SwissADME, UCSF Chimera, DoGSiteScorer, ADMETlab 3.0, AlphaFold3, PyMOL |
 
----
-
-### 🧬 Identrix
-
-**Local Biological Sequence Alignment Desktop Application**
-
-A lightweight desktop application for local biological sequence alignment using Biopython. Designed for privacy-conscious analysis by performing sequence comparisons entirely on the user's machine without relying on external web services.
-
-**Highlights**
-
-* Local FASTA-based sequence alignment
-* Thread-safe asynchronous processing
-* Desktop-first scientific workflow
-* Privacy-focused genomic analysis
-
-**Tech Stack**
-
-`Python` `Biopython` `Tkinter` `FASTA`
-
-**Status**
-
-🟢 Stable
-
----
-
-### 🧬 GeneLens
-
-**Gene & Protein Information Explorer**
-
-Desktop software that integrates NCBI and UniProt APIs to retrieve, organize, and visualize biological information from multiple public databases through a unified interface.
-
-**Highlights**
-
-* Multi-database querying
-* Batch gene/protein lookup
-* Structured biological data presentation
-* Exportable reports
-* Live progress tracking
-
-**Tech Stack**
-
-`Java` `NCBI API` `UniProt API` `JSON`
-
-**Status**
-
-🟢 Stable
+> *Every repository represents another step toward becoming a computational biologist capable of building software that advances biological research.*
 
 ---
 
@@ -235,31 +193,6 @@ Desktop software that integrates NCBI and UniProt APIs to retrieve, organize, an
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=7ahseeen&theme=github-dark&hide_border=true"/>
 
 </div>
-
----
-
-## Current Roadmap
-
-```text
-Scientific Programming      ████████████░░  85%
-
-Bioinformatics              ███████░░░░░░  55%
-
-Computational Biology       ██████░░░░░░░  50%
-
-Scientific Computing        ████████░░░░░  65%
-
-Research Skills             ████░░░░░░░░░  35%
-
-Artificial Intelligence     ███░░░░░░░░░░  30%
-
-Machine Learning            ██░░░░░░░░░░░  20%
-
-Computational Drug Design   ██░░░░░░░░░░░  20%
-```
-
-> *Every repository represents another step toward becoming a computational biologist capable of building software that advances biological research.*
-
 
 ---
 
