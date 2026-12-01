@@ -108,7 +108,7 @@ Currently, I'm strengthening my foundation in genomics while expanding into AI-d
 
 # Technical Stack
 
-## Programming Languages
+### Programming Languages
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -119,9 +119,7 @@ Currently, I'm strengthening my foundation in genomics while expanding into AI-d
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square"/>
 </p>
 
----
-
-## Scientific Computing & Data Analysis
+### Scientific Computing & Data Analysis
 
 <p>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy"/>
@@ -130,9 +128,7 @@ Currently, I'm strengthening my foundation in genomics while expanding into AI-d
 <img src="https://img.shields.io/badge/Biopython-009639?style=flat-square"/>
 </p>
 
----
-
-## Bioinformatics
+### Bioinformatics
 
 <p>
 <img src="https://img.shields.io/badge/BLAST-00599C?style=flat-square"/>
@@ -144,9 +140,7 @@ Currently, I'm strengthening my foundation in genomics while expanding into AI-d
 <img src="https://img.shields.io/badge/Linux_Workflows-Bioinformatics-1793D1?style=flat-square"/>
 </p>
 
----
-
-## Development Tools
+### Development Tools
 
 <p>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
@@ -157,18 +151,14 @@ Currently, I'm strengthening my foundation in genomics while expanding into AI-d
 <img src="https://img.shields.io/badge/PyCharm-21D789?style=flat-square&logo=pycharm"/>
 </p>
 
----
-
-## Operating Systems
+### Operating Systems
 
 <p>
 <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian"/>
 <img src="https://img.shields.io/badge/Linux-Overall_Environment-FCC624?style=flat-square&logo=linux&logoColor=black"/>
 </p>
 
----
-
-## Additional Interests
+### Additional Interests
 
 <p>
 <img src="https://img.shields.io/badge/Artificial_Intelligence-Future_Learning-412991?style=flat-square"/>
