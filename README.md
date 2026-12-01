@@ -17,21 +17,6 @@
     </a>
 </p>
 
----
-
-# Featured Projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [Identrix](https://github.com/7ahseeen/Identrix) | Desktop app for local DNA, RNA and protein sequence alignment. Sequences never leave your machine. | Python, Biopython, CustomTkinter |
-| [GeneLens](https://github.com/7ahseeen/GeneLens) | Desktop app that looks up genes and proteins in NCBI and UniProt and shows the results side by side. | Java, Swing, Gson |
-| [MutaMac](https://github.com/7ahseeen/MutaMac) | A DNA mismatch counter built from logic gates in the Digital simulator. | Digital (logic simulator) |
-| [allosteric-egfr-inhibitor-discovery](https://github.com/7ahseeen/allosteric-egfr-inhibitor-discovery) | Early-stage computer-aided drug design workflow on mutant EGFR (PDB 8TO4), completed in The Insilico Lab training. | SwissADME, UCSF Chimera, DoGSiteScorer, ADMETlab 3.0, AlphaFold3, PyMOL |
-
-> *Every repository represents another step toward becoming a computational biologist capable of building software that advances biological research.*
-
----
-
 <h3 align="left">Languages and Tools:</h3>
 <p align="center"> 
     <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
@@ -103,6 +88,21 @@ I am a **Bioinformatics Engineering undergraduate** at **Bangladesh Agricultural
 My interests lie at the intersection of **bioinformatics**, **computational biology**, **scientific software engineering**, **artificial intelligence**, and **automation**. I enjoy transforming biological data into reproducible computational workflows and building practical tools for researchers.
 
 Currently, I'm strengthening my foundation in genomics while expanding into AI-driven bioinformatics and computational drug discovery. My long-term goal is to contribute to impactful research, open-source scientific software, and next-generation computational biology.
+
+---
+
+# Featured Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Identrix](https://github.com/7ahseeen/Identrix) | Desktop app for local DNA, RNA and protein sequence alignment. Sequences never leave your machine. | Python, Biopython, CustomTkinter |
+| [GeneLens](https://github.com/7ahseeen/GeneLens) | Desktop app that looks up genes and proteins in NCBI and UniProt and shows the results side by side. | Java, Swing, Gson |
+| [MutaMac](https://github.com/7ahseeen/MutaMac) | A DNA mismatch counter built from logic gates in the Digital simulator. | Digital (logic simulator) |
+| [allosteric-egfr-inhibitor-discovery](https://github.com/7ahseeen/allosteric-egfr-inhibitor-discovery) | Early-stage computer-aided drug design workflow on mutant EGFR (PDB 8TO4), completed in The Insilico Lab training. | SwissADME, UCSF Chimera, DoGSiteScorer, ADMETlab 3.0, AlphaFold3, PyMOL |
+
+> *Every repository represents another step toward becoming a computational biologist capable of building software that advances biological research.*
+
+---
 
 ---
 
