@@ -287,12 +287,12 @@ Computational Drug Design   ██░░░░░░░░░░░  20%
 <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white"/>
 </a>
 
-<a href="#">
-<img src="https://img.shields.io/badge/ORCID-Future_Profile-A6CE39?style=for-the-badge"/>
+<a href="https://orcid.org/0009-0001-3377-1800">
+<img src="https://img.shields.io/badge/ORCID_Profile-A6CE39?style=for-the-badge"/>
 </a>
 
-<a href="#">
-<img src="https://img.shields.io/badge/ResearchGate-Future_Profile-00CCBB?style=for-the-badge"/>
+<a href="https://www.researchgate.net/profile/Tahsin-Ahmed-25">
+<img src="https://img.shields.io/badge/ResearchGate_Profile-00CCBB?style=for-the-badge"/>
 </a>
 
 </p>
